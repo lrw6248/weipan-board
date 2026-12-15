@@ -1,86 +1,66 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-12 09:00",
-  "micro_pb": 1.8059,
-  "signal": 3.0,
-  "diffusion": 87.5,
-  "avg_mv": 17.61,
-  "median_mv": 18.05,
-  "amount": 146.3,
-  "q25": 2.0966,
+  "date": "2026-12-14",
+  "updated_at": "2026-12-15 12:17",
+  "micro_pb": 1.8153,
+  "signal": 2.5,
+  "diffusion": 89.5,
+  "avg_mv": 17.7,
+  "median_mv": 18.21,
+  "amount": 75.9,
+  "q25": 2.0958,
   "q25_source": "东财真实历史截面 · 近 1800 个交易日",
   "market_source": "东方财富真实收盘截面",
   "history_source": "东方财富历史估值明细（每日真实截面重算最小400只）",
-  "history_days": 2170,
+  "history_days": 2171,
   "history_from": "2018-01-02",
-  "history_to": "2026-12-11",
+  "history_to": "2026-12-14",
   "thresholds": {
     "pb": 2.0,
     "signal": 3.0,
     "diffusion": 20.0
   },
   "indices": {
-    "巨盘(1-300)": 1.6634,
-    "大盘(301-800)": 2.013,
-    "中盘(801-1800)": 1.8308,
-    "小盘(1801-3800)": 1.858,
-    "沪深300": 1.4435,
-    "中证500": 1.6869,
-    "中证1000": 1.7444,
-    "中证2000": 1.9417
+    "巨盘(1-300)": 1.666,
+    "大盘(301-800)": 2.0358,
+    "中盘(801-1800)": 1.8445,
+    "小盘(1801-3800)": 1.878
   },
   "signal_detail": {
     "纵向(近1800日25%分位)": {
-      "value": 2.0966,
+      "value": 2.0958,
       "ok": true
     },
     "巨盘(1-300)": {
-      "value": 1.6634,
+      "value": 1.666,
       "ok": false
     },
     "大盘(301-800)": {
-      "value": 2.013,
+      "value": 2.0358,
       "ok": true
     },
     "中盘(801-1800)": {
-      "value": 1.8308,
+      "value": 1.8445,
       "ok": true
     },
     "小盘(1801-3800)": {
-      "value": 1.858,
-      "ok": true
-    },
-    "沪深300": {
-      "value": 1.4435,
-      "ok": false
-    },
-    "中证500": {
-      "value": 1.6869,
-      "ok": false
-    },
-    "中证1000": {
-      "value": 1.7444,
-      "ok": false
-    },
-    "中证2000": {
-      "value": 1.9417,
+      "value": 1.878,
       "ok": true
     }
   },
   "diff_detail": {
-    "above": 350,
+    "above": 358,
     "total": 400
   },
   "lights": {
     "pb": true,
-    "signal": true,
+    "signal": false,
     "diffusion": false
   },
-  "light_count": 2,
+  "light_count": 1,
   "verdict": {
-    "title": "重点跟踪",
-    "desc": "已进入击球区，还差 1 项就齐了。",
-    "tone": "warn"
+    "title": "继续观察",
+    "desc": "只亮 1 项，还构不成共振。",
+    "tone": "calm"
   },
   "history": [
     {
@@ -10931,6 +10911,11 @@
     {
       "date": "2026-12-11",
       "pb": 1.8059,
+      "source": "real"
+    },
+    {
+      "date": "2026-12-14",
+      "pb": 1.8153,
       "source": "real"
     }
   ]
