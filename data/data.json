@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23 23:23",
-  "micro_pb": 1.7465,
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 23:18",
+  "micro_pb": 1.7193,
   "signal": 2.5,
-  "diffusion": 21.25,
-  "avg_mv": 16.92,
+  "diffusion": 15.25,
+  "avg_mv": 16.83,
   "median_mv": 17.29,
-  "amount": 141.6,
-  "q25": 2.092,
+  "amount": 124.8,
+  "q25": 2.0903,
   "q25_source": "东财真实历史截面 · 近 1800 个交易日",
   "market_source": "东方财富真实收盘截面",
   "history_source": "东方财富历史估值明细（每日真实截面重算最小400只）",
-  "history_days": 2178,
+  "history_days": 2179,
   "history_from": "2018-01-02",
-  "history_to": "2026-12-23",
+  "history_to": "2026-12-24",
   "thresholds": {
     "pb": 2.0,
     "signal": 3.0,
     "diffusion": 20.0
   },
   "indices": {
-    "巨盘(1-300)": 1.6488,
-    "大盘(301-800)": 1.9846,
-    "中盘(801-1800)": 1.8003,
-    "小盘(1801-3800)": 1.8177
+    "巨盘(1-300)": 1.6442,
+    "大盘(301-800)": 1.9981,
+    "中盘(801-1800)": 1.8141,
+    "小盘(1801-3800)": 1.8205
   },
   "signal_detail": {
     "纵向(近1800日25%分位)": {
-      "value": 2.092,
+      "value": 2.0903,
       "ok": true
     },
     "巨盘(1-300)": {
-      "value": 1.6488,
+      "value": 1.6442,
       "ok": false
     },
     "大盘(301-800)": {
-      "value": 1.9846,
+      "value": 1.9981,
       "ok": true
     },
     "中盘(801-1800)": {
-      "value": 1.8003,
+      "value": 1.8141,
       "ok": true
     },
     "小盘(1801-3800)": {
-      "value": 1.8177,
+      "value": 1.8205,
       "ok": true
     }
   },
   "diff_detail": {
-    "above": 85,
+    "above": 61,
     "total": 400
   },
   "lights": {
     "pb": true,
     "signal": false,
-    "diffusion": false
+    "diffusion": true
   },
-  "light_count": 1,
+  "light_count": 2,
   "verdict": {
-    "title": "继续观察",
-    "desc": "只亮 1 项，还构不成共振。",
-    "tone": "calm"
+    "title": "重点跟踪",
+    "desc": "已进入击球区，还差 1 项就齐了。",
+    "tone": "warn"
   },
   "history": [
     {
@@ -10951,6 +10951,11 @@
     {
       "date": "2026-12-23",
       "pb": 1.7465,
+      "source": "real"
+    },
+    {
+      "date": "2026-12-24",
+      "pb": 1.7193,
       "source": "real"
     }
   ]
